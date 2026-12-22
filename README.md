@@ -18,6 +18,9 @@ Classificador de doenças foliares baseado em Transfer Learning (`ResNet18` / `E
 ### Interface Web em Produção (`GET /` — FastAPI)
 ![Interface Web Agro Grad-CAM em funcionamento](outputs/app_demo.png)
 
+### Exemplos nas 5 Classes de Tomate (Foto Original + Grad-CAM)
+![Exemplos das 5 classes de tomate com Grad-CAM](outputs/tomato_examples_grid.png)
+
 ### Explicabilidade Grad-CAM no Conjunto de Teste (Acertos e Erros)
 ![Grade Grad-CAM no conjunto de teste](outputs/gradcam_grid.png)
 
