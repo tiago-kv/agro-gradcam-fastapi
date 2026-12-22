@@ -14,8 +14,15 @@ Classificador de doenças foliares baseado em Transfer Learning (`ResNet18` / `E
   * **Macro F1-score:** `89,20%` (`0.8920`)
   * **F1 por classe:** `healthy (0,98)` · `Bacterial_spot (0,93)` · `Late_blight (0,91)` · `Septoria_leaf_spot (0,88)` · `Early_blight (0,76)`
 * **Evidências Visuais:**
-  * Grade Grad-CAM (acertos e erros): `outputs/gradcam_grid.png`
-  * Matriz de confusão (Teste): `outputs/test_confusion_matrix.png`
+
+### Interface Web em Produção (`GET /` — FastAPI)
+![Interface Web Agro Grad-CAM em funcionamento](outputs/app_demo.png)
+
+### Explicabilidade Grad-CAM no Conjunto de Teste (Acertos e Erros)
+![Grade Grad-CAM no conjunto de teste](outputs/gradcam_grid.png)
+
+### Matriz de Confusão no Conjunto de Teste (`N = 1.260`)
+![Matriz de confusão no conjunto de teste](outputs/test_confusion_matrix.png)
 
 ---
 
