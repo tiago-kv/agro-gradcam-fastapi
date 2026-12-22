@@ -1,0 +1,9 @@
+.venv/
+data/
+notebooks/
+outputs/
+tests/
+__pycache__/
+*.pyc
+.git/
+.github/

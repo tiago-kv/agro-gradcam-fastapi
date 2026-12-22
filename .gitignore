@@ -1,0 +1,20 @@
+# Dados brutos e processados
+data/*
+!data/.gitkeep
+
+# Modelos pesados (versione apenas se desejar via Git LFS ou Releases)
+models/*.pth
+models/*.pt
+models/*.onnx
+!models/.gitkeep
+
+# Ambientes e cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
